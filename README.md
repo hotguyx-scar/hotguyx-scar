@@ -13,7 +13,11 @@
 
 
 <p align="center">
-  𝐩𝗂𝖾𝗋 ⱺ𝗋 𝐩𝗂𝖾𝗋𝖼𝖾𝗒⠀(⸝⸝ᴗ﹏ᴗ⸝⸝)⠀𝐭ɦ𝖾𝗒⠀/⠀𝐭ɦ𝖾ꭑ
+  ${\color{#99C0C2}\text{𝐩𝗂𝖾𝗋}}$
+  ${\color{#E6E5E7}\text{ⱺ𝗋}}$
+  ${\color{#99C0C2}\text{𝐩𝗂𝖾𝗋𝖼𝖾𝗒}}$
+  ${\color{#E6E5E7}\text{⠀(⸝⸝ᴗ﹏ᴗ⸝⸝)⠀}}$
+  ${\color{#844E44}\text{𝐭ɦ𝖾𝗒⠀/⠀𝐭ɦ𝖾ꭑ}}$
 </p>
 
 <p align="center">
