@@ -21,7 +21,14 @@
 </p>
 
 <p align="center">
-  𝚰SFP-T 𝟑⍵4⠀⠀𝐜υ𝗍𝗂𝖾⠀⠀𝐒𝖼α𝗋'𝗌 𝐟α𐓣⠀𓉳ིྀㅤ𝐦𝖼𝗒𝗍–𝐟α𐓣ᑯⱺꭑ
+  ${\color{#844E44}\text{𝚰SFP-T}}$
+  ${\color{#E6E5E7}\text{ 𝟑⍵4}}$
+  ${\color{#844E44}\text{⠀⠀𝐜υ𝗍𝗂𝖾⠀⠀}}$
+  ${\color{#99C0C2}\text{𝐒𝖼α𝗋'𝗌 𝐟α𐓣}}$
+  ${\color{#E6E5E7}\text{⠀𓉳ིྀㅤ}}$
+  ${\color{#844E44}\text{𝐦𝖼𝗒𝗍}}$
+  ${\color{#E6E5E7}\text{–}}$
+  ${\color{#99C0C2}\text{𝐟α𐓣ᑯⱺꭑ}}$
 </p>
 
 <p align="center">
