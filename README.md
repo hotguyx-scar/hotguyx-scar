@@ -3,7 +3,10 @@
 
 ![divider2](https://files.catbox.moe/8io997.png)
 <p align="center">
-  ┣▇▇▇═──⠀⠀𐏑ॱ༏ིྀ𓏽⠀⠀𝐰𝖾ᥣ𝖼ⱺꭑ𝖾⠀ ᵎ!ᵎ
+  ${\color{#885A51}\text{┣▇▇▇═──}}$
+  ${\color{#E6E6E7}\text{⠀⠀𐏑ॱ༏ིྀ𓏽⠀⠀}}$
+  ${\color{#B2CDCD}\text{𝐰𝖾ᥣ𝖼ⱺꭑ𝖾}}$
+  ${\color{#E6E6E7}\text{⠀ ᵎ!ᵎ}}$
 </p>
 
 ![hotguy](https://files.catbox.moe/7h8jvr.png)
